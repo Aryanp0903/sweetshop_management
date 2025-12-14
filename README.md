@@ -2,6 +2,8 @@
 
 A full-stack MERN (MongoDB, Express, React, Node.js) application for managing a sweet shop inventory. Built with TypeScript and following Test-Driven Development (TDD) principles.
 
+**Repository:** [https://github.com/Aryanp0903/sweetshop_management](https://github.com/Aryanp0903/sweetshop_management)
+
 ## 🎯 Features
 
 ### Backend API
