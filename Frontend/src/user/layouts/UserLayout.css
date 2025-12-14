@@ -1,0 +1,111 @@
+.user-layout {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.user-header {
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.user-header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.user-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: #333;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.logo-icon {
+  font-size: 2rem;
+}
+
+.logo-text {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.user-nav {
+  display: flex;
+  gap: 1.5rem;
+  flex: 1;
+  justify-content: center;
+}
+
+.user-nav-item {
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  color: #666;
+  font-weight: 500;
+  transition: all 0.3s;
+  border-bottom: 2px solid transparent;
+}
+
+.user-nav-item:hover {
+  color: #f5576c;
+}
+
+.user-nav-item.active {
+  color: #f5576c;
+  border-bottom-color: #f5576c;
+}
+
+.user-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-greeting {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.user-main {
+  min-height: calc(100vh - 80px);
+}
+
+.user-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .user-header-content {
+    flex-direction: column;
+    padding: 1rem;
+  }
+  
+  .user-nav {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .user-content {
+    padding: 1rem;
+  }
+}
+
